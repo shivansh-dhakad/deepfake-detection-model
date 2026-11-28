@@ -1,5 +1,5 @@
 {
-  "ownerSlug": "YOUR_KAGGLE_USERNAME",
+  "ownerSlug": "shivanshdhakad",
   "modelSlug": "deepfake-detector-efficientnet-b0",
   "instanceSlug": "default",
   "framework": "pyTorch",
