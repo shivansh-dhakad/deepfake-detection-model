@@ -1,0 +1,10 @@
+{
+  "ownerSlug": "YOUR_KAGGLE_USERNAME",
+  "title": "Deepfake Detector - EfficientNet-B0",
+  "slug": "deepfake-detector-efficientnet-b0",
+  "subtitle": "Binary REAL vs FAKE face image classifier, fine-tuned from ImageNet EfficientNet-B0 (ROC-AUC 0.96)",
+  "isPrivate": true,
+  "description": "See README.md. EfficientNet-B0 fine-tuned in PyTorch to classify images as REAL (0) or FAKE (1) on the Deepfake and Real Images dataset. Test accuracy 86.2%, recall 96.8%, ROC-AUC 0.960.",
+  "publishTime": "",
+  "provenanceSources": "https://www.kaggle.com/datasets/manjilkarki/deepfake-and-real-images"
+}
